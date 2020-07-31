@@ -1,5 +1,5 @@
 # 目录
-[前言](www.google.com)
+[前言](https://github.com/billsou/Parallel-Universe/wiki/%E5%89%8D%E8%A8%80#%E5%89%8D%E8%A8%80)
 1. [分布式自治组织DAO](www.google.com)
 2. PU的项目概述及应用场景
 - 1. PU 的项目概述
